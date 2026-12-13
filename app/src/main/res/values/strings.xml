@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">X AURA Scanner</string>
+    <string name="header_new_scan">New Scan</string>
+    <string name="action_scan_question">Scan Question</string>
+    <string name="action_upload_photo">Upload Photo</string>
+    <string name="action_solve_math">Solve Math</string>
+    <string name="action_rotate_left">Rotate Left</string>
+    <string name="action_rotate_right">Rotate Right</string>
+    <string name="action_reset_crop">Reset Crop</string>
+    <string name="action_copy_solution">Copy Solution</string>
+    <string name="action_scan_another">Scan Another</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_clear_history">Clear</string>
+    <string name="home_subtitle">Snap or upload any math problem for clear step-by-step solutions</string>
+    <string name="home_empty_title">Ready to solve</string>
+    <string name="home_empty_body">Point your camera at an equation, worksheet, or handwritten math note, or pick an image from your gallery.</string>
+    <string name="recent_history_title">Recent History</string>
+    <string name="preview_title">Adjust &amp; Crop</string>
+    <string name="preview_hint">Drag the corners to frame your math problem, or rotate if needed.</string>
+    <string name="processing_title">Analyzing Equation</string>
+    <string name="processing_subtitle">Reading symbols and preparing step-by-step reasoning…</string>
+    <string name="result_question_label">Extracted Question</string>
+    <string name="result_steps_label">Step-by-Step Solution</string>
+    <string name="result_final_answer_label">Final Answer</string>
+    <string name="copied_feedback">Solution copied to clipboard</string>
+    <string name="error_title">No Math Question Detected</string>
+    <string name="error_blurry_default">The image appears too blurry, dark, or lacks a readable math expression. Try cropping closer or taking a clearer photo.</string>
+    <string name="error_no_camera">No camera app found on this device. Use Upload Photo instead.</string>
+    <string name="error_image_load">Could not read the selected photo. Please choose another image.</string>
+    <string name="firebase_notice_title">Sample Mode Active</string>
+    <string name="firebase_notice_body">Live AI math solving requires Firebase. Currently showing a sample step-by-step response.</string>
+</resources>

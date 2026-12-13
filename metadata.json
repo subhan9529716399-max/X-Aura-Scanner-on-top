@@ -1,0 +1,6 @@
+{
+  "name": "X AURA Scanner",
+  "description": "Mobile-first AI math scanner that solves equations step-by-step from camera or gallery photos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
